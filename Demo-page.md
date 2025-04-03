@@ -10,7 +10,7 @@
 _Greate to know_
 
 
-`this is code 
+` 
 public class FibonacciSeries {
     public static void main(String[] args) {
         int n = 10; // Number of terms to display
